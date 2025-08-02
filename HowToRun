@@ -1,0 +1,7 @@
+# Build and run using Docker Compose
+docker-compose up --build
+
+or 
+docker-compose build
+docker-compose up
+
